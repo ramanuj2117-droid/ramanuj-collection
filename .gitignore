@@ -1,0 +1,8 @@
+.env*
+*.properties
+*.class
+bin/
+__pycache__/
+.venv/
+node_modules/
+balanced_signals.csv
